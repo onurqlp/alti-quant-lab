@@ -1,9 +1,9 @@
 {
   "product": "ALTI QUANT RESEARCH LAB",
   "version": "1.0.0",
-  "generated_at_utc": "2026-12-05T00:41:33Z",
-  "scan_id": "alti-20261205T0041Z",
-  "last_successful_scan_utc": "2026-12-05T00:41:33Z",
+  "generated_at_utc": "2026-12-05T08:49:29Z",
+  "scan_id": "alti-20261205T0849Z",
+  "last_successful_scan_utc": "2026-12-05T08:49:29Z",
   "scan_status": "PARTIAL_LIVE",
   "mode": "READ_ONLY_LIVE",
   "live_source_count": 7,
@@ -183,20 +183,16 @@
       "instrument_class": "USDT_LINEAR_PERPETUAL",
       "data_label": "READ_ONLY_LIVE",
       "rate_unit": "SIGNED_FRACTION_PER_EVENT",
-      "last_realized_rate_fraction": -1.18295508684e-05,
-      "last_realized_time_utc": "2026-12-05T00:00:00Z",
-      "last_settlement_age_hours": 0.69,
+      "last_realized_rate_fraction": -2.56181124781e-05,
+      "last_realized_time_utc": "2026-12-05T08:00:00Z",
+      "last_settlement_age_hours": 0.82,
       "interval_hours": 8.0,
       "interval_source": "VERIFIED_SETTLEMENT_HISTORY",
-      "next_funding_time_utc": "2026-12-05T08:00:00Z",
-      "indicative_rate_fraction": -2.89693156988e-05,
+      "next_funding_time_utc": "2026-12-05T16:00:00Z",
+      "indicative_rate_fraction": -2.81059131383e-05,
       "indicative_is_realized": false,
-      "daily_observed_run_rate_fraction": -3.54887e-05,
+      "daily_observed_run_rate_fraction": -7.68543e-05,
       "historical_events": [
-        {
-          "time_utc": "2026-12-01T08:00:00Z",
-          "rate_fraction": 6.64510338311e-05
-        },
         {
           "time_utc": "2026-12-01T16:00:00Z",
           "rate_fraction": 7.75424219026e-05
@@ -240,6 +236,10 @@
         {
           "time_utc": "2026-12-05T00:00:00Z",
           "rate_fraction": -1.18295508684e-05
+        },
+        {
+          "time_utc": "2026-12-05T08:00:00Z",
+          "rate_fraction": -2.56181124781e-05
         }
       ],
       "metadata": {
@@ -248,11 +248,11 @@
         "margin": "USDT",
         "contract_multiplier": 0.01,
         "contract_multiplier_unit": "BTC",
-        "next_after_upcoming_utc": "2026-12-05T16:00:00Z",
+        "next_after_upcoming_utc": "2026-12-06T00:00:00Z",
         "exchange_timestamp_available": false,
         "market_quote_age_seconds": null
       },
-      "received_utc": "2026-12-05T00:41:33Z",
+      "received_utc": "2026-12-05T08:49:29Z",
       "source_url": "https://www.okx.com/docs-v5/en/",
       "source_read_only": true,
       "access_to_trading": "UNVERIFIED"
@@ -263,20 +263,16 @@
       "instrument_class": "USDT_LINEAR_PERPETUAL",
       "data_label": "READ_ONLY_LIVE",
       "rate_unit": "SIGNED_FRACTION_PER_EVENT",
-      "last_realized_rate_fraction": 5.12421500727e-05,
-      "last_realized_time_utc": "2026-12-05T00:00:00Z",
-      "last_settlement_age_hours": 0.69,
+      "last_realized_rate_fraction": -8.0374676897e-06,
+      "last_realized_time_utc": "2026-12-05T08:00:00Z",
+      "last_settlement_age_hours": 0.82,
       "interval_hours": 8.0,
       "interval_source": "VERIFIED_SETTLEMENT_HISTORY",
-      "next_funding_time_utc": "2026-12-05T08:00:00Z",
-      "indicative_rate_fraction": 3.0339254052e-05,
+      "next_funding_time_utc": "2026-12-05T16:00:00Z",
+      "indicative_rate_fraction": -2.75168679803e-05,
       "indicative_is_realized": false,
-      "daily_observed_run_rate_fraction": 0.0001537265,
+      "daily_observed_run_rate_fraction": -2.41124e-05,
       "historical_events": [
-        {
-          "time_utc": "2026-12-01T08:00:00Z",
-          "rate_fraction": 2.35285126204e-05
-        },
         {
           "time_utc": "2026-12-01T16:00:00Z",
           "rate_fraction": 6.23198937275e-05
@@ -320,6 +316,10 @@
         {
           "time_utc": "2026-12-05T00:00:00Z",
           "rate_fraction": 5.12421500727e-05
+        },
+        {
+          "time_utc": "2026-12-05T08:00:00Z",
+          "rate_fraction": -8.0374676897e-06
         }
       ],
       "metadata": {
@@ -328,11 +328,11 @@
         "margin": "USDT",
         "contract_multiplier": 0.1,
         "contract_multiplier_unit": "ETH",
-        "next_after_upcoming_utc": "2026-12-05T16:00:00Z",
+        "next_after_upcoming_utc": "2026-12-06T00:00:00Z",
         "exchange_timestamp_available": false,
         "market_quote_age_seconds": null
       },
-      "received_utc": "2026-12-05T00:41:33Z",
+      "received_utc": "2026-12-05T08:49:29Z",
       "source_url": "https://www.okx.com/docs-v5/en/",
       "source_read_only": true,
       "access_to_trading": "UNVERIFIED"
@@ -363,22 +363,22 @@
     "fallback_used": true,
     "binance_source_asof_utc": null,
     "secondary_source_asof_utc": null,
-    "binance_received_utc": "2026-12-05T00:41:33Z",
-    "received_at_utc": "2026-12-05T00:41:33Z",
-    "okx_book_asof_utc": "2026-12-05T00:41:35.159000Z",
-    "okx_book_age_seconds": -1.63,
+    "binance_received_utc": "2026-12-05T08:49:29Z",
+    "received_at_utc": "2026-12-05T08:49:29Z",
+    "okx_book_asof_utc": "2026-12-05T08:49:30.753000Z",
+    "okx_book_age_seconds": -1.52,
     "best_quotes": {
       "OKX": {
-        "bid": 1.00143,
-        "ask": 1.00144,
-        "bid_qty_base": 8200.371677,
-        "ask_qty_base": 14980.431061
+        "bid": 1.00138,
+        "ask": 1.00139,
+        "bid_qty_base": 1063059.270508,
+        "ask_qty_base": 62697.666915
       },
       "KRAKEN": {
-        "bid": 1.0014,
-        "ask": 1.0015,
-        "bid_qty_base": 24138.199,
-        "ask_qty_base": 1012170.38
+        "bid": 1.0013,
+        "ask": 1.0014,
+        "bid_qty_base": 326906.9,
+        "ask_qty_base": 1008858.384
       }
     },
     "depth_levels": 20,
@@ -388,9 +388,9 @@
         "buy_venue": "OKX",
         "sell_venue": "KRAKEN",
         "base_units": 1000.0,
-        "buy_vwap": 1.00144,
-        "sell_vwap": 1.0014,
-        "gross_spread_bps": -0.399,
+        "buy_vwap": 1.00139,
+        "sell_vwap": 1.0013,
+        "gross_spread_bps": -0.899,
         "net_spread_bps": null,
         "net_pnl": null,
         "fees_known": false,
@@ -401,9 +401,9 @@
         "buy_venue": "KRAKEN",
         "sell_venue": "OKX",
         "base_units": 1000.0,
-        "buy_vwap": 1.0015,
-        "sell_vwap": 1.00143,
-        "gross_spread_bps": -0.699,
+        "buy_vwap": 1.0014,
+        "sell_vwap": 1.00138,
+        "gross_spread_bps": -0.2,
         "net_spread_bps": null,
         "net_pnl": null,
         "fees_known": false,
@@ -471,7 +471,7 @@
       "30Y": 5.42
     },
     "slope_10y_minus_2y_pct_points": 0.22,
-    "days_since_source": 2.03,
+    "days_since_source": 2.37,
     "data_label": "REFERENCE_ONLY",
     "repo_rate": null,
     "dirty_price": null,
@@ -518,13 +518,13 @@
     "market": "US_EQUITIES",
     "currency": "USD",
     "adjustment_claim": "UNADJUSTED_OR_MIXED",
-    "last_complete_session": "2026-12-03",
-    "aligned_sessions": 507,
+    "last_complete_session": "2026-12-04",
+    "aligned_sessions": 508,
     "observed_return_20d_percent": {
-      "KO": -0.9916,
-      "PEP": -2.0433
+      "KO": -0.0104,
+      "PEP": -3.1813
     },
-    "relative_return_20d_pct_points": 1.0517,
+    "relative_return_20d_pct_points": 3.1709,
     "raw_licensed_prices_redistributed": false,
     "redistribution_rights_verified": false,
     "trade_ready": false,
@@ -551,13 +551,13 @@
     "market": "US_ETF",
     "currency": "USD",
     "adjustment_claim": "UNADJUSTED_OR_MIXED",
-    "last_complete_session": "2026-12-03",
-    "aligned_sessions": 507,
+    "last_complete_session": "2026-12-04",
+    "aligned_sessions": 508,
     "observed_return_20d_percent": {
-      "IVV": -3.5927,
-      "VOO": -3.5898
+      "IVV": -0.6506,
+      "VOO": -0.6825
     },
-    "relative_return_20d_pct_points": -0.0029,
+    "relative_return_20d_pct_points": 0.0319,
     "raw_licensed_prices_redistributed": false,
     "redistribution_rights_verified": false,
     "trade_ready": false,
@@ -575,28 +575,28 @@
       "symbol": "BTCUSDT",
       "status": "ACCESS_BLOCKED",
       "message": "HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
-      "received_utc": "2026-12-05T00:41:33Z"
+      "received_utc": "2026-12-05T08:49:29Z"
     },
     {
       "venue": "OKX",
       "symbol": "BTCUSDT",
       "status": "READ_ONLY_LIVE",
       "message": "Historical event and contract metadata validated",
-      "received_utc": "2026-12-05T00:41:33Z"
+      "received_utc": "2026-12-05T08:49:29Z"
     },
     {
       "venue": "BINANCE",
       "symbol": "ETHUSDT",
       "status": "ACCESS_BLOCKED",
       "message": "HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
-      "received_utc": "2026-12-05T00:41:33Z"
+      "received_utc": "2026-12-05T08:49:29Z"
     },
     {
       "venue": "OKX",
       "symbol": "ETHUSDT",
       "status": "READ_ONLY_LIVE",
       "message": "Historical event and contract metadata validated",
-      "received_utc": "2026-12-05T00:41:33Z"
+      "received_utc": "2026-12-05T08:49:29Z"
     }
   ],
   "errors": [
@@ -605,17 +605,134 @@
       "symbol": "BTCUSDT",
       "status": "ACCESS_BLOCKED",
       "message": "HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
-      "received_utc": "2026-12-05T00:41:33Z"
+      "received_utc": "2026-12-05T08:49:29Z"
     },
     {
       "venue": "BINANCE",
       "symbol": "ETHUSDT",
       "status": "ACCESS_BLOCKED",
       "message": "HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
-      "received_utc": "2026-12-05T00:41:33Z"
+      "received_utc": "2026-12-05T08:49:29Z"
     }
   ],
   "recent_observations": [
+    {
+      "id": "16b204ffb4ad41ed4e2b",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:39Z",
+      "strategy": "A2",
+      "kind": "WATCH_ONLY",
+      "venue": null,
+      "symbol": null,
+      "reason": "Historical matched US price inputs, rights/borrow/NAV not confirmed",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "READ_ONLY_LIVE"
+    },
+    {
+      "id": "75a93d6fa684527eb061",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:36Z",
+      "strategy": "A1",
+      "kind": "WATCH_ONLY",
+      "venue": null,
+      "symbol": null,
+      "reason": "Historical matched US price inputs, rights/borrow/NAV not confirmed",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "READ_ONLY_LIVE"
+    },
+    {
+      "id": "9cd5ab8807ff8545a4e3",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:32Z",
+      "strategy": "T0",
+      "kind": "WATCH_ONLY",
+      "venue": null,
+      "symbol": null,
+      "reason": "Official Treasury par yield context, no repo quote",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "READ_ONLY_LIVE"
+    },
+    {
+      "id": "fba86d5ba431b68c14fd",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:32Z",
+      "strategy": "A3",
+      "kind": "WATCH_ONLY",
+      "venue": null,
+      "symbol": null,
+      "reason": "Verified spot basket input candles; rank/OOS and borrow missing",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "READ_ONLY_LIVE"
+    },
+    {
+      "id": "558b55cc198954e0fe74",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:31Z",
+      "strategy": "B2",
+      "kind": "WATCH_ONLY",
+      "venue": null,
+      "symbol": "USDCUSDT",
+      "reason": "Two-venue USDC/USDT quote screen only: timestamp, fees and transfer access not verified",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "READ_ONLY_LIVE"
+    },
+    {
+      "id": "3cd2908acba4df68e7f5",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:30Z",
+      "strategy": "B1",
+      "kind": "REJECTED",
+      "venue": null,
+      "symbol": "ETHUSDT",
+      "reason": "CROSS_VENUE_MISSING: Only one or zero validated venues",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "NOT_VERIFIED"
+    },
+    {
+      "id": "244607697e3b6f0354be",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:30Z",
+      "strategy": "B1",
+      "kind": "SOURCE_ERROR",
+      "venue": "BINANCE",
+      "symbol": "ETHUSDT",
+      "reason": "ACCESS_BLOCKED: HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "NOT_VERIFIED"
+    },
+    {
+      "id": "454b0630d66ab4484305",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:30Z",
+      "strategy": "B1",
+      "kind": "REJECTED",
+      "venue": null,
+      "symbol": "BTCUSDT",
+      "reason": "CROSS_VENUE_MISSING: Only one or zero validated venues",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "NOT_VERIFIED"
+    },
+    {
+      "id": "e8cffe4975d6eb173310",
+      "scan_id": "alti-20261205T0849Z",
+      "time_utc": "2026-12-05T08:49:29Z",
+      "strategy": "B1",
+      "kind": "SOURCE_ERROR",
+      "venue": "BINANCE",
+      "symbol": "BTCUSDT",
+      "reason": "ACCESS_BLOCKED: HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
+      "paper_fill": "PAPER_NO_FILL",
+      "realized_pnl": null,
+      "mode": "NOT_VERIFIED"
+    },
     {
       "id": "b784210f50e2194ffbef",
       "scan_id": "alti-20261205T0041Z",
@@ -1790,123 +1907,6 @@
       "id": "53f9ec4f7c55fc985d4a",
       "scan_id": "alti-20261129T0954Z",
       "time_utc": "2026-11-29T09:55:08Z",
-      "strategy": "A2",
-      "kind": "WATCH_ONLY",
-      "venue": null,
-      "symbol": null,
-      "reason": "Historical matched US price inputs, rights/borrow/NAV not confirmed",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "READ_ONLY_LIVE"
-    },
-    {
-      "id": "19e27b0f41939c83ae89",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:55:03Z",
-      "strategy": "A1",
-      "kind": "WATCH_ONLY",
-      "venue": null,
-      "symbol": null,
-      "reason": "Historical matched US price inputs, rights/borrow/NAV not confirmed",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "READ_ONLY_LIVE"
-    },
-    {
-      "id": "989872e7bca430216666",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:55:00Z",
-      "strategy": "T0",
-      "kind": "WATCH_ONLY",
-      "venue": null,
-      "symbol": null,
-      "reason": "Official Treasury par yield context, no repo quote",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "READ_ONLY_LIVE"
-    },
-    {
-      "id": "aa0ae4547603b4762671",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:55:00Z",
-      "strategy": "A3",
-      "kind": "WATCH_ONLY",
-      "venue": null,
-      "symbol": null,
-      "reason": "Verified spot basket input candles; rank/OOS and borrow missing",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "READ_ONLY_LIVE"
-    },
-    {
-      "id": "126afe3a4b6cdc648642",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:54:59Z",
-      "strategy": "B2",
-      "kind": "WATCH_ONLY",
-      "venue": null,
-      "symbol": "USDCUSDT",
-      "reason": "Two-venue USDC/USDT quote screen only: timestamp, fees and transfer access not verified",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "READ_ONLY_LIVE"
-    },
-    {
-      "id": "1cb7c116a04bb8b69a7b",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:54:59Z",
-      "strategy": "B1",
-      "kind": "REJECTED",
-      "venue": null,
-      "symbol": "ETHUSDT",
-      "reason": "CROSS_VENUE_MISSING: Only one or zero validated venues",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "NOT_VERIFIED"
-    },
-    {
-      "id": "5a39afcd0e952e3e7874",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:54:58Z",
-      "strategy": "B1",
-      "kind": "SOURCE_ERROR",
-      "venue": "BINANCE",
-      "symbol": "ETHUSDT",
-      "reason": "ACCESS_BLOCKED: HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "NOT_VERIFIED"
-    },
-    {
-      "id": "c810389eba629c054e79",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:54:58Z",
-      "strategy": "B1",
-      "kind": "REJECTED",
-      "venue": null,
-      "symbol": "BTCUSDT",
-      "reason": "CROSS_VENUE_MISSING: Only one or zero validated venues",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "NOT_VERIFIED"
-    },
-    {
-      "id": "f8bd53e4e6f0121b9ae4",
-      "scan_id": "alti-20261129T0954Z",
-      "time_utc": "2026-11-29T09:54:58Z",
-      "strategy": "B1",
-      "kind": "SOURCE_ERROR",
-      "venue": "BINANCE",
-      "symbol": "BTCUSDT",
-      "reason": "ACCESS_BLOCKED: HTTP 451 from https://fapi.binance.com/fapi/v1/premiumIndex",
-      "paper_fill": "PAPER_NO_FILL",
-      "realized_pnl": null,
-      "mode": "NOT_VERIFIED"
-    },
-    {
-      "id": "67e105da8b9c486ed751",
-      "scan_id": "alti-20261129T0153Z",
-      "time_utc": "2026-11-29T01:53:54Z",
       "strategy": "A2",
       "kind": "WATCH_ONLY",
       "venue": null,
